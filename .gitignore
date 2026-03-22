@@ -1,0 +1,46 @@
+# 🔹 Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Virtual Environment (VERY IMPORTANT)
+venv/
+env/
+.venv/
+
+# 🔹 IDE files
+.vscode/
+.idea/
+
+# 🔹 Build folders
+build/
+dist/
+*.egg-info/
+
+# 🔹 Jupyter Notebook
+.ipynb_checkpoints/
+
+# 🔹 Environment variables
+.env
+
+# 🔹 Database files
+*.db
+*.sqlite3
+
+# 🔹 Logs
+*.log
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 ML Model files (important - usually large)
+model/*.h5
+model/*.pkl
+
+# 🔹 Optional: ignore data files (if large dataset)
+Data/
+
+# 🔹 Optional: output/generated files
+Output/
